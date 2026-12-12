@@ -1,0 +1,24 @@
+
+body {
+  margin: 0;
+  background-color: #1a9b29; /* Replace with any color you want (e.g., '#f4f4f9', '#222', 'lightblue') */
+  font-family: sans-serif;
+}
+.icon-btn {
+
+  font-size: 1.5rem;
+  border: 1px solid #1e5719;
+  border-radius: 45%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+  filter: brightness(0.92);
+
+background-color: rgb(141, 23, 23);
+}
